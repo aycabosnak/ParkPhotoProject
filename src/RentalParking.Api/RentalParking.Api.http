@@ -1,0 +1,24 @@
+@RentalParking.Api_HostAddress = http://localhost:5062
+@rentalId = 33333333-3333-3333-3333-333333333333
+
+GET {{RentalParking.Api_HostAddress}}/api/rentals/active
+X-User-Id: 11111111-1111-1111-1111-111111111111
+
+###
+
+POST {{RentalParking.Api_HostAddress}}/api/rentals/{{rentalId}}/end/session
+X-User-Id: 11111111-1111-1111-1111-111111111111
+
+###
+
+GET {{RentalParking.Api_HostAddress}}/api/reviews
+
+###
+
+POST {{RentalParking.Api_HostAddress}}/api/reviews/00000000-0000-0000-0000-000000000000/resolve
+Content-Type: application/json
+
+{
+  "accepted": true,
+  "staffNote": "Park alanı içinde."
+}

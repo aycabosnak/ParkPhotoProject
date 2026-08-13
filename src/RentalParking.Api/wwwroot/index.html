@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Park fotoğrafı çekin</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <p class="eyebrow">Kiralama bitirme</p>
+      <h1>Park fotoğrafı çekin</h1>
+      <p id="rental-meta" class="meta">Aktif kiralama yükleniyor…</p>
+    </header>
+
+    <section id="camera-card" class="card hidden">
+      <div class="viewfinder">
+        <video id="camera" autoplay playsinline muted></video>
+        <div class="frame"></div>
+        <p class="hint">Aracı ve çevresini kadraja alın. Yalnızca anlık kamera; galeri yok.</p>
+      </div>
+      <button id="shutter" class="shutter" type="button">Fotoğraf çek</button>
+    </section>
+
+    <section id="preview-card" class="card hidden">
+      <p class="preview-label">Çekilen fotoğraf</p>
+      <img id="preview" alt="Çekilen park fotoğrafı" />
+    </section>
+
+    <section id="status-card" class="card status">
+      <p id="status-title" class="status-title">Kiralamayı bitirmek için fotoğraf gerekli</p>
+      <p id="status-text">Galeriden seçilemez. Kamerayla park yerini şimdi çekin.</p>
+    </section>
+
+    <section class="actions">
+      <button id="start-btn" class="btn primary hidden" type="button">Kamerayı aç</button>
+      <button id="retry-btn" class="btn ghost hidden" type="button">Tekrar fotoğraf çek</button>
+      <button id="review-btn" class="btn warning hidden" type="button">İncelemeye gönder</button>
+      <button id="reset-btn" class="btn quiet" type="button">Demo kiralamayı sıfırla</button>
+      <a class="ops-link" href="/review.html">Operatör inceleme kuyruğu</a>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
